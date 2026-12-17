@@ -1,0 +1,1 @@
+Open index.html in a browser or open this folder in VS Code. Three pages share style.css. Original Wix image URLs require internet and could not be verified. Layout and colors are approximations because the rendered Wix design was unavailable. Contact form opens the local email client; booking buttons lead to contact page. No backend or live filtering is included.
